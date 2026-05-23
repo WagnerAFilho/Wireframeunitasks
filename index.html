@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe UniTasks</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #4a90e2;
+            --success: #28a745;
+            --danger: #dc3545;
+            --warning: #ffc107;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --bg: #e9ecef;
+            --card-bg: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { background: var(--bg); padding: 20px; font-family: Arial, sans-serif; }
+
+        .container { max-width: 700px; margin: 0 auto; }
+
+        /* ===== CABEÇALHO ===== */
+        header { text-align: center; margin-bottom: 25px; }
+        .logo { display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--primary); font-size: 2rem; }
+        .subtitle { color: #6c757d; margin-top: 5px; font-size: 0.9rem; }
+
+        /* Labels simples */
+        .label { 
+            background: #ff4444; 
+            color: white; 
+            padding: 2px 6px; 
+            border-radius: 3px; 
+            font-size: 9px; 
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        /* ===== FORMULÁRIO ===== */
+        .form { background: var(--card-bg); padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .input-row { display: flex; gap: 10px; margin-bottom: 10px; }
+        .input { flex: 1; height: 35px; background: #f5f5f5; border-radius: 6px; }
+        .btn { background: var(--primary); height: 35px; border-radius: 6px; }
+
+        /* ===== FILTROS ===== */
+        .filters { display: flex; gap: 10px; margin-bottom: 15px; }
+        .filter { background: var(--card-bg); padding: 8px 15px; border-radius: 20px; }
+        .search { margin-left: auto; height: 30px; border-radius: 20px; background: var(--card-bg); width: 150px; }
+
+        /* ===== LISTA ===== */
+        .list { background: var(--card-bg); padding: 20px; border-radius: 10px; min-height: 100px; }
+        .empty { text-align: center; color: #999; font-size: 0.9rem; }
+
+        /* ===== STATS ===== */
+        .stats { display: flex; justify-content: center; gap: 30px; background: var(--card-bg); padding: 15px; border-radius: 10px; }
+        .stat { text-align: center; }
+        .stat-num { font-size: 1.5rem; color: var(--primary); font-weight: bold; }
+        .stat-label { font-size: 0.8rem; color: #666; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- 1. CABEÇALHO -->
+        <header>
+            <div class="label">1. CABEÇALHO</div>
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>UniTasks</span>
+            </div>
+            <p class="subtitle">Organize suas tarefas universitárias</p>
+        </header>
+
+        <!-- 2. BANCO DE DADOS -->
+        <div style="text-align:center; margin-bottom:15px; padding:8px; background:#d4edda; color:#155724; border-radius:6px; font-size:0.8rem;">
+            <i class="fas fa-database"></i> Dados salvos no navegador
+        </div>
+
+        <!-- 3. FORMULÁRIO -->
+        <div class="form">
+            <div class="label">3. NOVA TAREFA</div>
+            <div class="input-row">
+                <div class="input" style="flex:2;">O que você precisa fazer?</div>
+                <div class="input" style="flex:1;">Disciplina</div>
+            </div>
+            <div class="input-row">
+                <div class="input">Data</div>
+                <div class="input">Prioridade</div>
+                <div class="btn" style="width:120px; color:white; text-align:center; padding-top:8px;">
+                    <i class="fas fa-plus"></i> Adicionar
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. FILTROS -->
+        <div class="filters">
+            <div class="label">4. FILTROS</div>
+            <div class="filter">Todas</div>
+            <div class="filter">Pendentes</div>
+            <div class="filter">Concluídas</div>
+            <div class="search">Buscar...</div>
+        </div>
+
+        <!-- 5. LISTA -->
+        <div class="list">
+            <div class="label">5. LISTA DE TAREFAS</div>
+            <p class="empty">Nenhuma tarefa ainda.<br>Adicione sua primeira tarefa!</p>
+        </div>
+
+        <!-- 6. ESTATÍSTICAS -->
+        <div class="stats">
+            <div class="label" style="position:absolute; margin-top:-35px;">6. ESTATÍSTICAS</div>
+            <div class="stat">
+                <div class="stat-num">0</div>
+                <div class="stat-label">Total</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">0</div>
+                <div class="stat-label">Pendentes</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">0</div>
+                <div class="stat-label">Concluídas</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
